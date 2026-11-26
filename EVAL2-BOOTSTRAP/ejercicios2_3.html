@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Ejercicio 3</title>
+        <link href="css/bootstrap.min.css" rel="stylesheet" >
+        <script src="js/bootstrap.bundle.min.js"></script>
+    </head>
+    <body class="container-fluid">
+        <h1 class="text-center">FORMULARIO</h1>
+        <div>
+            <form action="#" method="post">
+                <div class="row row-cols-1 row-cols-md-2">
+                    <div class="col p-4">
+                        <section>
+                            <fieldset>
+                                <legend class="col-8 col-md-8 offset-md-1">Primera parte del formulario</legend>
+                                <div class="row p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="trato" >Trato: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="trato" type="text" name="trato"  class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row  p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="email">Email: </label>	
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="email" name="email" type="email" required autofocus class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row  p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="url">URL: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="url" type="url" name="url" required class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row  p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="fecha">Fecha: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="fecha" name="fecha" type="date" min="2014-01-01" max="2014-12-31"  class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row  p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="hora">Hora: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="hora" name="hora"  type="time" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row  p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="dia">Dia: </label>	
+                                    <div class="col-8 col-md-8 offset-md-1">			
+                                        <input id="dia" name="dia" type="datetime-local" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row  p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="mes">Mes: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="mes" name="mes" type="month" class="form-control">
+                                    </div>
+                                </div>
+                            </fieldset>
+                        </section>
+                    </div>
+                    <div class="col p-4">
+                        <section id="derecha">
+                            <fieldset>
+                                <legend class="col-8 col-md-8 offset-md-1">Segunda parte del formulario</legend>
+                                <div class="row p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="semana">Semana: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="semana" name="semana" type="week" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="numero">Número: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="numero" name="numero" type="number" min="0" max="100" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row  p-2 p-md-0">
+                                    <label for="rango" class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal">Rango: </label>
+                                    <div class="col-8 col-md-8 offset-md-1 d-flex">
+                                        <input class="flex-fill" id="rango" name="rango" type="range" min="0" max="20" step="2" >
+                                    </div>
+                                </div>
+                                <div class="row p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="tfno">Teléfono: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="tfno" name="tfno" type="tel" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="buscar">Búsqueda: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="buscar" name="buscar" type="search" placeholder="Busca algo" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row p-2 p-md-0">
+                                    <label class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal" for="color">Color: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="color" name="color" type="color" >
+                                    </div>
+                                </div>
+                                <div class="row p-2 p-md-0">
+                                    <label for="pass" class="col-4 col-md-8 offset-md-1 fw-bold fw-md-normal">Contraseña: </label>
+                                    <div class="col-8 col-md-8 offset-md-1">
+                                        <input id="pass" name="pass" type="password" pattern="[0-9][A-Z]{3}" title="1 número y 3 letras mayusculas" class="form-control">
+                                    </div>
+                                </div>
+                            </fieldset>
+                        </section>
+                    </div>
+                </div>
+                <div>
+                    <div>
+                        <div class="row">
+                            <button class="col-1 offset-6 btn bg-success text-white" type="button">Enviar</button>
+                            <button class="col-1 btn bg-success text-white" type="button">Cancelar</button>
+                        </div>
+                    </div>
+                </div>
+            </form> 
+        </div>
+        
+    </body>
+</html>
