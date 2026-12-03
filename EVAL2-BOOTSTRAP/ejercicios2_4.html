@@ -11,87 +11,87 @@
     </head>
 
     <body>
-        <div>
+        <div class="container-fluid">
             <header class="text-center">
                 <div>
                     <h1>Nombre Apellidos</h1>
                     <h2>{ Diseñador Web }</h2>
                 </div>
                 <nav>
-                    <ul class="list-group">
-                        <li class="border border-info rounded my-2"><a class="text-white" href="index.html" >HOME<br>BIENVENIDO</a></li>
-                        <li class="border border-info rounded my-2"><a class="text-secondary" href="#formacion">FORMACIÓN<br>ACADÉMICA</a></li>
-                        <li class="border border-info rounded my-2"><a class="text-white" href="#experiencia">EXPERIENCIA<br>LABORAL</a></li>
-                        <li class="border border-info rounded my-2"><a class="text-secondary" href="#tecnologias">TECNOLOGÍAS<br>EMPLEADAS</a></li>
+                    <ul class="list-group list-unstyled list-group-horizontal-md d-md-flex flex-md-row w-100"">
+                        <li class="border border-info rounded my-2 flex-fill"><a class="text-white" href="index.html" >HOME<br>BIENVENIDO</a></li>
+                        <li class="border border-info rounded my-2 flex-fill"><a class="text-secondary" href="#formacion">FORMACIÓN<br>ACADÉMICA</a></li>
+                        <li class="border border-info rounded my-2 flex-fill"><a class="text-secondary" href="#experiencia">EXPERIENCIA<br>LABORAL</a></li>
+                        <li class="border border-info rounded my-2 flex-fill"><a class="text-secondary" href="#tecnologias">TECNOLOGÍAS<br>EMPLEADAS</a></li>
                     </ul>
                 </nav>
             </header>
-            <div>
+            <div> 
                 <main>
-                    <div>
-                        <div>
+                    <div class="row">
+                        <div class="col-12 col-sm-4">
                             <article >
                                 <h3><span class="badge bg-primary rounded-pill">1</span> ¿Quien Soy?</h3>
                                 <p>Lorem ipsum dolor amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                             </article>
                         </div>
-                        <div>
+                        <div class="col-12 col-sm-4">
                             <article >
                                 <h3><span class="badge bg-primary rounded-pill">2</span> ¿Que Ofrezco?</h3>
                                 <p>Lorem ipsum dolor amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                             </article>
                         </div>
-                        <div>
+                        <div class="col-12 col-sm-4">
                             <article >
                                 <h3><span class="badge bg-primary rounded-pill">3</span> ¿Quien Soy?</h3>
                                 <p>Lorem ipsum dolor amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                             </article>
                         </div>
-                        <div>
+                        <div class="col-12 col-sm-4">
                             <article >
                                 <h3><span class="badge bg-primary rounded-pill">4</span> ¿Que Ofrezco?</h3>
                                 <p>Lorem ipsum dolor amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                             </article>
                         </div>
-                        <div>
+                        <div class="col-12 col-sm-4">
                             <article >
-                                <h3><span class="dropcap">5</span> ¿Quien Soy?</h3>
+                                <h3><span class="badge bg-primary rounded-pill">5</span> ¿Quien Soy?</h3>
                                 <p>Lorem ipsum dolor amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                             </article>
                         </div>
-                        <div>
+                        <div class="col-12 col-sm-4">
                             <article >
-                                <h3><span>6</span> ¿Que Ofrezco?</h3>
+                                <h3><span class="badge bg-primary rounded-pill">6</span> ¿Que Ofrezco?</h3>
                                 <p>Lorem ipsum dolor amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                             </article>
                         </div>
                     </div>
                 </main>
             </div>
-            <div>
+            <div class="container">
                 <footer>
                     <h3>Contacto</h3>
                     <form action="#" method="post">
-                        <div>
-                            <label for="nombre" >Nombre:</label>
-                            <div >
+                        <div class="row mb-3">
+                            <label class="col-12 col-sm-2 col-form-label" for="nombre" >Nombre:</label>
+                            <div class="col-12 col-sm-10">
                                 <input placeholder="Introduce tu nombre" type="text" name="nombre" class="form-control" id="nombre" required=""><!-- autofocus="" -->  
                             </div>
                         </div>
-                        <div>
-                            <label for="email">Email:</label>
-                            <div >
+                        <div class="row mb-3">
+                            <label class="col-12 col-sm-2 col-form-label" for="email">Email:</label>
+                            <div class="col-12 col-sm-10">
                                 <input placeholder="Introduce tu correo electrónico" type="email" name="email" class="form-control" id="email" required="">
                             </div>
                         </div>
-                        <div>
-                            <label for="mensaje" >Mensaje:</label>
-                            <div >
+                        <div class="row mb-3">
+                            <label class="col-12 col-sm-2 col-form-label" for="mensaje" >Mensaje:</label>
+                            <div class="col-12 col-sm-10">
                                 <textarea placeholder="Introduce tu mensaje" name="mensaje" id="mensaje" class="form-control" required=""></textarea>
                             </div>
                         </div>
-                        <div>
-                            <button type="button" >Enviar</button>
+                        <div class="text-center">
+                            <button class="btn btn-primary" type="button" >Enviar</button>
                         </div>
                     </form>
                 </footer>
